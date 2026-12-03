@@ -16,7 +16,24 @@ SHA-3 is a group of hashing algorithms using the text "Hello World" and includes
 
 # Purpose of this project
 
-To apply a different Hashing algorithm to the text "Hello World", before this was done on my {SHA-2}[https://github.com/CharlesCS0/Secure-Hash-Algorithm-2]
+To apply a different Hashing algorithm to the text "Hello World", before this was done on my [SHA-2](https://github.com/CharlesCS0/Secure-Hash-Algorithm-2) project.
+
+# Example outcome
+
+| **SHA-3**   | **Hello World**     |
+| -------- | -------- |
+| SHA3-224       |    |
+| SHA3-256       |    |
+| SHA3-384       |    |
+| SHA3-512       |    |
+
+# Tested platforms 
+
+
+# Requirements 
+
+[Python 3](https://www.python.org/downloads/)
+
 
 # Links
 
