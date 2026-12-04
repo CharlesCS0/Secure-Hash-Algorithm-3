@@ -22,10 +22,10 @@ To apply a different Hashing algorithm to the text "Hello World", before this wa
 
 | **SHA-3**   | **Hello World**     |
 | -------- | -------- |
-| SHA3-224       |    |
-| SHA3-256       |    |
-| SHA3-384       |    |
-| SHA3-512       |    |
+| SHA3-224       | 8e800079a0b311788bf29353f400eff969b650a3597c91efd9aa5b38   |
+| SHA3-256       | e167f68d6563d75bb25f3aa49c29ef612d41352dc00606de7cbd630bb2665f51   |
+| SHA3-384       | a78ec2851e991638ce505d4a44efa606dd4056d3ab274ec6fdbac00cde16478263ef7213bad5a7db7044f58d637afdeb   |
+| SHA3-512       | 3d58a719c6866b0214f96b0a67b37e51a91e233ce0be126a08f35fdf4c043c6126f40139bfbc338d44eb2a03de9f7bb8eff0ac260b3629811e389a5fbee8a894   |
 
 # Tested platforms 
 
