@@ -29,6 +29,8 @@ To apply a different Hashing algorithm to the text "Hello World", before this wa
 
 # Tested platforms 
 
+This program has been tested on:
+- Windows 11 Pro
 
 # Requirements 
 
