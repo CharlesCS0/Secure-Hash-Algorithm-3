@@ -6,7 +6,7 @@ Hashing is a one-way process, which makes recovering the original data nearly im
 
 # About
 
-Python 3 was used to create this program.
+Python 3 was used to create this program. Visual Studio Code was used as the development environment to write/test these programs.
 
 SHA-3 is a group of hashing algorithms using the text "Hello World" and includes the following algorithms:
 - SHA3-224
