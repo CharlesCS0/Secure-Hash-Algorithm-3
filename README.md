@@ -31,6 +31,7 @@ To apply a different Hashing algorithm to the text "Hello World", before startin
 
 This program has been tested on:
 - Windows 11 Pro
+- Linux Mint
 
 # Requirements 
 
